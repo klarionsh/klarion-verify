@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import { verifyReceipt } from '../index.mjs';
 
 function usage() {
-  process.stderr.write(`klarion-verify — Offline Ed25519 Decision Receipt Verifier
+  process.stderr.write(`klarion-verify: Offline Ed25519 Decision Receipt Verifier
 
 Usage:
   klarion-verify --key <public.pem> <receipt.json | receipts.jsonl | -> [--site <origin>] [--json]
