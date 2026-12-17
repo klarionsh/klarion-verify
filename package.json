@@ -1,0 +1,46 @@
+{
+  "name": "@klarion/verify",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline Ed25519 decision receipt verifier CLI and library for Klarion Guard (https://klarion.sh).",
+  "type": "module",
+  "main": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs"
+    }
+  },
+  "bin": {
+    "klarion-verify": "./bin/klarion-verify.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "index.d.ts",
+    "bin/klarion-verify.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "klarion",
+    "ed25519",
+    "receipt",
+    "verification",
+    "audit",
+    "security",
+    "soc",
+    "compliance"
+  ],
+  "homepage": "https://klarion.sh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/klarionsh/klarion-verify.git"
+  },
+  "license": "MIT"
+}
